@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="Cloudi5 Technologies — Enterprise UX" />
+</div>
+
 # Cloudi5 Technologies — UI/UX Design
 
 ## Project Overview
