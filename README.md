@@ -84,8 +84,7 @@ Design system and interactive prototypes delivered. Received positive feedback f
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#UIUXDesigner #Figma #EnterpriseUX #ResponsiveDesign #CoimbatoreJobs #ChennaiJobs #MaduraiJobs #SingaporeJobs #DubaiJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: UIUXDesigner, Figma, EnterpriseUX, ResponsiveDesign, CoimbatoreJobs, ChennaiJobs, MaduraiJobs, SingaporeJobs, DubaiJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
