@@ -1,0 +1,17 @@
+{
+  "product": "Cloudi5 Technologies Enterprise Workflow Portal",
+  "version": "1.0.0",
+  "wcagTarget": "AA",
+  "color": {
+    "bgCanvas": "#F4F7FB",
+    "surfaceCard": "#FFFFFF",
+    "textPrimary": "#0F172A",
+    "textSecondary": "#475569",
+    "brandIndigo": "#3730A3",
+    "actionTeal": "#0F766E",
+    "warningAmber": "#B45309",
+    "dangerRed": "#B91C1C",
+    "borderSubtle": "#CBD5E1"
+  },
+  "breakpoints": { "mobile": 375, "tablet": 768, "desktop": 1280 }
+}
